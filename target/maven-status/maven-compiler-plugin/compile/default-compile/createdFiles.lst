@@ -1,0 +1,10 @@
+com\mycompany\quantumradar\PrivateSpeedRule.class
+com\mycompany\quantumradar\QuRadar.class
+com\mycompany\quantumradar\Observation.class
+com\mycompany\quantumradar\SeatbeltRule.class
+com\mycompany\quantumradar\Fine.class
+com\mycompany\quantumradar\TruckSpeedRule.class
+com\mycompany\quantumradar\CarType.class
+com\mycompany\quantumradar\QuantumRadar.class
+com\mycompany\quantumradar\Violation.class
+com\mycompany\quantumradar\Rule.class
